@@ -1,3 +1,1 @@
-
-document.getElementById('result').innerText = "22°C - Güneşli";
-document.getElementById('status-box').innerText = "Bugün koşulur kanka!";
+document.body.innerHTML = "<h1 style='color:red; margin-top:40vh; text-align:center;'>💥 KRİTİK HATA!</h1>";
